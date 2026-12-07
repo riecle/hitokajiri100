@@ -172,3 +172,4 @@
 {"ts":"2026-12-04","loop":"auto-critic","phase":"audit","signal":"weak_rate","expectation":"<0.25","actual":"0.37","drop":1,"top_issue":"facts_only","severity":2}
 {"ts":"2026-12-05","loop":"auto-critic","phase":"audit","signal":"weak_rate","expectation":"<0.25","actual":"0.59","drop":1,"top_issue":"facts_only","severity":2}
 {"ts":"2026-12-06","loop":"auto-critic","phase":"audit","signal":"weak_rate","expectation":"<0.25","actual":"0.54","drop":3,"top_issue":"facts_only","severity":2}
+{"ts":"2026-12-07","loop":"auto-critic","phase":"audit","signal":"weak_rate","expectation":"<0.25","actual":"0.63","drop":0,"top_issue":"facts_only","severity":2}
